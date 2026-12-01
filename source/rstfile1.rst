@@ -56,7 +56,7 @@ Start from the PHYTEC product page rather than a generic NXP development kit. A 
 .. START:image:0:1:1
 
 .. figure:: _images/figure_01.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 1. PHYTEC phyBOARD-Pollux download area, Design Files → Pinmuxing
@@ -187,7 +187,7 @@ For inspecting the complete vendor project, opening the downloaded working copy 
 .. START:image:0:3:2
 
 .. figure:: _images/figure_02.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 2. phyCORE-iMX6UL_1468_2_v4.0.mex selected in Start development. Click Finish to open it.
@@ -225,7 +225,7 @@ Import the MEX — step by step
 .. START:image:0:3:7
 
 .. figure:: _images/figure_03.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 3. Import wizard with Import Configuration (*.mex)
@@ -237,7 +237,7 @@ Import the MEX — step by step
 .. START:image:0:3:8
 
 .. figure:: _images/figure_04.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 4. Browse for the MEX and choose functional groups for import.
@@ -272,7 +272,7 @@ Verify the configuration first
 .. START:image:0:4:2
 
 .. figure:: _images/figure_05.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 5. Practical Linux workspace after opening the PHYTEC i.MX6UL MEX:
@@ -311,7 +311,7 @@ Inspect the loaded hardware information
 .. START:image:0:4:6
 
 .. figure:: _images/figure_06.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 6. Practical Overview pane
@@ -347,7 +347,7 @@ Inspect a UART interface
 .. START:image:0:5:2
 
 .. figure:: _images/figure_07.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 7. NXP Peripheral Signals view showing expandable peripherals and routing status.
@@ -404,7 +404,7 @@ Practice: inspect and change one route
 .. START:image:0:6:2
 
 .. figure:: _images/figure_08.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 8. Practical package view: pin A12 currently routed to LCDIF lcdif_data_14 (LCD_DATA14); GPIO3_IO19 and other alternatives are listed.
@@ -416,7 +416,7 @@ Practice: inspect and change one route
 .. START:image:0:6:3
 
 .. figure:: _images/figure_09.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 9. Practical Routing Details, BOARD_InitPins: CSI signals, package ball/pad, PHYTEC X1 connector labels, power group and direction.
@@ -431,7 +431,7 @@ Read the actual i.MX6UL electrical settings
 .. START:image:0:6:5
 
 .. figure:: _images/figure_10.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 10. Practical Routing Details: hysteresis, pull/keeper, open-drain, speed, drive strength and slew rate.
@@ -445,7 +445,7 @@ Scroll horizontally in Routing Details to see the electrical columns. The suppli
 .. START:image:0:6:7
 
 .. figure:: _images/figure_11.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 11. Practical continuation of the electrical-property table; unsupported fields show n/a.
@@ -523,7 +523,7 @@ Handle errors and warnings
 .. START:image:0:7:4
 
 .. figure:: _images/figure_12.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 12. NXP reference routing errors and warning indicators;
@@ -572,7 +572,7 @@ Save the editable project
 .. START:image:0:8:2
 
 .. figure:: _images/figure_13.png
-   :width: 100%
+   :width: 60%
    :align: center
 
    Figure 13. NXP Export wizard: Pins Tool → Export Source Files.
